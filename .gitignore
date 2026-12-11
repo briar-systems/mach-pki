@@ -1,3 +1,4 @@
 out/
 test/*/dep/
 test/*/out/
+/dep/
